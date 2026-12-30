@@ -21,7 +21,7 @@ short films. The posts are also there in [Russian](https://modelsofmind.com/ru/t
 |---|---|---|
 | 1 | [Dot products and cosine similarity in 4,096 dimensions](https://modelsofmind.com/blog/2026/math-for-ml-01-dot-products/)<br>Films and a viewer on squared paper, cosines of random pairs in the embedding tables of Qwen3-0.6B and Qwen3-8B, random vectors in 3 to 4,096 dimensions, a random projection that keeps the cosines, three embedding models under one threshold, and the largest attention scores of GPT-2. | [Kaggle](https://www.kaggle.com/code/qmarva/math-for-ml-01-dot-products-and-cosines) · [Colab](https://colab.research.google.com/github/mlsamurai/math-for-machine-learning/blob/main/notebooks/colab/m01_dot_products.ipynb) |
 | 2 | [Matrix multiplication and einsum in a Transformer](https://modelsofmind.com/blog/2026/math-for-ml-02-matrix-multiplication/)<br>One product read by cells, rows, columns and sheets, the price of one token of Qwen3-0.6B, a GPT-2 head that turns Monday into Tuesday, einsum in twenty lines, the attention of Qwen3 rewritten in einsum, the cost of attention with two orders of brackets, Strassen on a clock, and AlphaEvolve's 48 multiplications checked with one line. | [Kaggle](https://www.kaggle.com/code/qmarva/math-for-ml-02-matrix-multiplication-and-einsum) · [Colab](https://colab.research.google.com/github/mlsamurai/math-for-machine-learning/blob/main/notebooks/colab/m02_matrix_multiplication.ipynb) |
-| 3 | Eigenvectors, PCA and the ring of weekdays inside a language model | coming |
+| 3 | [Eigenvectors, PCA and the ring of weekdays inside a language model](https://modelsofmind.com/blog/2026/math-for-ml-03-eigenvectors-pca/)<br>Four weeks of coffee and deadlines seen from every direction, the power method and PCA in twenty lines, 5,000 tokens of GPT-2 in one picture, the ring of weekdays and months, the curves that PCA draws from random walks, the same ring in 120,000 news items, and an experiment that turns the ring inside the running model. | [Kaggle](https://www.kaggle.com/code/qmarva/math-for-ml-03-eigenvectors-and-pca) · [Colab](https://colab.research.google.com/github/mlsamurai/math-for-machine-learning/blob/main/notebooks/colab/m03_eigenvectors_pca.ipynb) |
 | 4 | Singular value decomposition and the noise in trained weights | coming |
 | 5 | The Fourier transform and how a network learns to add | coming |
 
@@ -72,8 +72,8 @@ short films. The posts are also there in [Russian](https://modelsofmind.com/ru/t
 notebooks install their small helper package, `tfs`, from
 [the first course's repository](https://github.com/mlsamurai/transformers-from-scratch/tree/main/src/tfs), and download
 the models and data at run time from their original sources, each under its own licence: Qwen3 (Apache-2.0), GPT-2 (MIT),
-the embedding models and sentence pairs of lesson 1 from the Hugging Face Hub, and AlphaEvolve's published results
-(Apache-2.0) for lesson 2.
+the embedding models and sentence pairs of lesson 1 from the Hugging Face Hub, AlphaEvolve's published results
+(Apache-2.0) for lesson 2, and the AG News collection for lesson 3.
 
 ## Citing
 
